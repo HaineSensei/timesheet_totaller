@@ -30,3 +30,7 @@ date, start, end
   ```
 - **Extended hours:** `26:30` means `02:30` the next day (forward only)
 - **Whitespace:** Handled around times
+
+## Claude Involvement
+
+Claude helped clean up this README but had no involvement with the actual code.
